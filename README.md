@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-17 problems so far: 10 found, 6 partial, 1 missing.
+18 problems so far: 11 found, 6 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -16,6 +16,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 20 | [Valid Parentheses](problems/0020-valid-parentheses.md) | Easy | 150 Evaluate Reverse Polish Notation, 224 Basic Calculator | folklore | Samelson and Bauer, 1959 (stack method) | Not found | partial | medium |
 | 36 | [Valid Sudoku](problems/0036-valid-sudoku.md) | Medium | 37 Sudoku Solver | book | Dell Pencil Puzzles & Word Games, May 1979 | 1979 | found | high |
 | 42 | [Trapping Rain Water](problems/0042-trapping-rain-water.md) | Hard | 84 Largest Rectangle in Histogram, 11 Container With Most Water | unknown | Not found | Not found | missing | high |
+| 51 | [N-Queens](problems/0051-n-queens.md) | Hard | 52 N-Queens II, 37 Sudoku Solver | book | Bezzel, 1848 (chess puzzle) | 1848 | found | medium |
 | 53 | [Maximum Subarray](problems/0053-maximum-subarray.md) | Medium | 152 Maximum Product Subarray, 121 Best Time to Buy and Sell Stock | paper | Grenander (1977), told by Bentley (1984) | 1977 | found | high |
 | 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 Longest Common Subsequence | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
