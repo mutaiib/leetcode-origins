@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-32 problems so far: 13 found, 11 partial, 8 missing.
+33 problems so far: 13 found, 11 partial, 9 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -29,6 +29,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence.md) | Medium | 217 Contains Duplicate | unknown | Not found | Not found | missing | high |
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle.md) | Easy | 142 Linked List Cycle II, 287 Find the Duplicate Number | book | Knuth, 1969 (credits Floyd) | 1969 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
+| 155 | [Min Stack](problems/0155-min-stack.md) | Medium | 20 Valid Parentheses, 739 Daily Temperatures | unknown | Not found | Not found | missing | high |
 | 167 | [Two Sum II](problems/0167-two-sum-ii-input-array-is-sorted.md) | Medium | 1 Two Sum, 15 3Sum, 11 Container With Most Water | folklore | Gajentaan and Overmars, 1995 (3SUM inner step) | Not found | partial | medium |
 | 207 | [Course Schedule](problems/0207-course-schedule.md) | Medium | 210 Course Schedule II, 269 Alien Dictionary | paper | Kahn, 1962 | 1962 | found | medium |
 | 208 | [Implement Trie (Prefix Tree)](problems/0208-implement-trie-prefix-tree.md) | Medium | 211 Design Add and Search Words | paper | de la Briandais, 1959 | 1959 | found | medium |
