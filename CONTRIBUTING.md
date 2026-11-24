@@ -54,6 +54,17 @@ Use the best source you can find, in this order:
 - **Medium:** a reliable later source says it, but we haven't seen the original.
 - **Low:** only one weak source, or we are reading between the lines.
 
+## Checking sources
+
+Every page ends with a Sources table. Give each source an ID (S1, S2, ...) and cite it next to each claim.
+
+For each source:
+
+1. Open the link yourself. Do not cite a link you have not opened.
+2. Check that the page says what you claim. A search result snippet is not enough.
+3. Record the result: does it load, does it support the claim, and the date you checked.
+4. If a link breaks or does not support the claim, fix the claim, find a better source, or remove the claim.
+
 ## Ground rules
 
 - Write "Not found" instead of guessing.

@@ -4,18 +4,18 @@
 
 ## Summary
 
-| Field | Value |
-|-------|-------|
-| Origin type | paper / book / contest / folklore / unknown |
-| Earliest source | [title, year, link] |
-| Year first posed | |
-| Problem creator | Not found |
-| First solver | Not found |
-| Algorithm and inventor | |
-| Years to an efficient solution | |
-| Research result? | yes / no / unknown |
-| Trace status | found / partial / missing |
-| Confidence | high / medium / low |
+| Field | Value | Source |
+|-------|-------|--------|
+| Origin type | paper / book / contest / folklore / unknown | [S1] |
+| Earliest source | [title, year, link] | [S1] |
+| Year first posed | | [S1] |
+| Problem creator | Not found | [S1] |
+| First solver | Not found | [S1] |
+| Algorithm and inventor | | [S1] |
+| Years to an efficient solution | | [S1] |
+| Research result? | yes / no / unknown | [S1] |
+| Trace status | found / partial / missing | |
+| Confidence | high / medium / low | |
 
 ## Compares to
 
@@ -39,4 +39,8 @@ List the gaps. For example: "No record of who wrote the contest problem."
 
 ## Sources
 
-- [Title](link), checked YYYY-MM-DD
+Open every link before you cite it. Check that the page loads and says what you claim.
+
+| ID | Source | Supports | Result |
+|----|--------|----------|--------|
+| S1 | [Title](link) | The claim this source backs up | Loads / does not load. Supports it / does not. Checked YYYY-MM-DD. |
