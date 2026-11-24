@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-30 problems so far: 13 found, 11 partial, 6 missing.
+31 problems so far: 13 found, 11 partial, 7 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -19,6 +19,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 20 | [Valid Parentheses](problems/0020-valid-parentheses.md) | Easy | 150 Evaluate Reverse Polish Notation, 224 Basic Calculator | folklore | Samelson and Bauer, 1959 (stack method) | Not found | partial | medium |
 | 36 | [Valid Sudoku](problems/0036-valid-sudoku.md) | Medium | 37 Sudoku Solver | book | Dell Pencil Puzzles & Word Games, May 1979 | 1979 | found | high |
 | 42 | [Trapping Rain Water](problems/0042-trapping-rain-water.md) | Hard | 84 Largest Rectangle in Histogram, 11 Container With Most Water | unknown | Not found | Not found | missing | high |
+| 49 | [Group Anagrams](problems/0049-group-anagrams.md) | Medium | 242 Valid Anagram, 1 Two Sum | folklore | Not found | Not found | missing | high |
 | 51 | [N-Queens](problems/0051-n-queens.md) | Hard | 52 N-Queens II, 37 Sudoku Solver | book | Bezzel, 1848 (chess puzzle) | 1848 | found | medium |
 | 53 | [Maximum Subarray](problems/0053-maximum-subarray.md) | Medium | 152 Maximum Product Subarray, 121 Best Time to Buy and Sell Stock | paper | Grenander (1977), told by Bentley (1984) | 1977 | found | high |
 | 70 | [Climbing Stairs](problems/0070-climbing-stairs.md) | Easy | 746 Min Cost Climbing Stairs, 322 Coin Change | book | Pingala, c. 450–200 BC | c. 450–200 BC | found | medium |
@@ -32,7 +33,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 208 | [Implement Trie (Prefix Tree)](problems/0208-implement-trie-prefix-tree.md) | Medium | 211 Design Add and Search Words | paper | de la Briandais, 1959 | 1959 | found | medium |
 | 217 | [Contains Duplicate](problems/0217-contains-duplicate.md) | Easy | 1 Two Sum, 128 Longest Consecutive Sequence | paper | Ben-Or, 1983 (lower bound) | Not found | partial | medium |
 | 238 | [Product of Array Except Self](problems/0238-product-of-array-except-self.md) | Medium | 42 Trapping Rain Water | unknown | Not found | Not found | missing | high |
-| 242 | [Valid Anagram](problems/0242-valid-anagram.md) | Easy | 49 | folklore | Lycophron, 3rd century BC (word play) | Not found | missing | medium |
+| 242 | [Valid Anagram](problems/0242-valid-anagram.md) | Easy | 49 Group Anagrams | folklore | Lycophron, 3rd century BC (word play) | Not found | missing | medium |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 332 | [Reconstruct Itinerary](problems/0332-reconstruct-itinerary.md) | Hard | 207 Course Schedule | paper | Euler, 1736 (Königsberg bridges) | 1736 | found | high |
 | 347 | [Top K Frequent Elements](problems/0347-top-k-frequent-elements.md) | Medium | 215 Kth Largest Element in an Array | folklore | Hoare, 1961 (selection step only) | Not found | partial | medium |
