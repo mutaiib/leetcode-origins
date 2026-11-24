@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-9 problems so far: 5 found, 3 partial, 1 missing.
+10 problems so far: 6 found, 3 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -20,6 +20,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
+| 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 
 Click a problem for its page in [`problems/`](problems/). Each page links to LeetCode, lists the people involved and says what we could not find. The same data is in [`data/problems.csv`](data/problems.csv) so you can sort it.
