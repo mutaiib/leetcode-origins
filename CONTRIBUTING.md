@@ -1,6 +1,6 @@
 # How to add or edit a problem
 
-Copy [`problems/_template.md`](problems/_template.md), name it with the LeetCode number and title (for example `0084-largest-rectangle-in-histogram.md`), and fill it in. Then add the same facts as a row in the README table and in `data/problems.csv`.
+Copy [`problems/_template.md`](problems/_template.md), name it with the LeetCode number and title (for example `0084-largest-rectangle-in-histogram.md`), and fill it in. Then add a row for it in `data/problems.csv` and run `python3 scripts/build_readme.py` to rebuild the README table.
 
 ## The fields
 
@@ -68,5 +68,5 @@ For each source:
 ## Ground rules
 
 - Write "Not found" instead of guessing.
-- Link to LeetCode. Do not copy problem statements.
+- Link to LeetCode. Do not copy problem statements. LeetCode links are for navigation, not sources.
 - Every claim needs a source link.

@@ -8,11 +8,13 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
+3 problems so far: 1 found, 2 partial, 0 missing.
+
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
-| 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
 | 15 | [3Sum](problems/0015-3sum.md) | Medium | 1 Two Sum, 167 Two Sum II | paper | Gajentaan and Overmars, 1995 | 1995 | found | high |
-| 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | 1993 | partial | medium |
+| 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
+| 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 
 Click a problem for its page in [`problems/`](problems/). Each page links to LeetCode, lists the people involved and says what we could not find. The same data is in [`data/problems.csv`](data/problems.csv) so you can sort it.
 
@@ -23,7 +25,12 @@ Click a problem for its page in [`problems/`](problems/). Each page links to Lee
 - **Compares to** lists other problems that use the same idea. If you solved one, the others should feel familiar.
 - **"Not found"** means we looked and found no record. We never guess a name.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules and [PLAN.md](PLAN.md) for what comes next.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules.
+
+## What comes next
+
+- Add more problems, starting with the ones that have a real history: classic graph, dynamic programming and string problems.
+- Check the original papers where we have only relied on Wikipedia so far. Each page lists what is still unchecked.
 
 ## A note on LeetCode content
 
