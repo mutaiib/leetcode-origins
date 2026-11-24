@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-34 problems so far: 13 found, 12 partial, 9 missing.
+35 problems so far: 13 found, 12 partial, 10 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -44,6 +44,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 684 | [Redundant Connection](problems/0684-redundant-connection.md) | Medium | 323 Number of Connected Components, 1584 Min Cost to Connect All Points | folklore | Galler and Fischer, 1964 (union-find) | Not found | partial | medium |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 | 743 | [Network Delay Time](problems/0743-network-delay-time.md) | Medium | 787 Cheapest Flights Within K Stops, 1631 Path With Minimum Effort, 1584 Min Cost to Connect All Points | paper | Dijkstra, 1959 | 1959 | found | high |
+| 853 | [Car Fleet](problems/0853-car-fleet.md) | Medium | 739 Daily Temperatures, 84 Largest Rectangle in Histogram | unknown | Not found | Not found | missing | high |
 | 1143 | [Longest Common Subsequence](problems/1143-longest-common-subsequence.md) | Medium | 72 Edit Distance, 300 Longest Increasing Subsequence | paper | Wagner and Fischer, 1974 | Not found | partial | medium |
 | 1584 | [Min Cost to Connect All Points](problems/1584-min-cost-to-connect-all-points.md) | Medium | 743 Network Delay Time, 684 Redundant Connection | paper | Borůvka, 1926 | 1926 | found | high |
 
