@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-33 problems so far: 13 found, 11 partial, 9 missing.
+34 problems so far: 13 found, 12 partial, 9 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -36,6 +36,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 217 | [Contains Duplicate](problems/0217-contains-duplicate.md) | Easy | 1 Two Sum, 128 Longest Consecutive Sequence | paper | Ben-Or, 1983 (lower bound) | Not found | partial | medium |
 | 238 | [Product of Array Except Self](problems/0238-product-of-array-except-self.md) | Medium | 42 Trapping Rain Water | unknown | Not found | Not found | missing | high |
 | 242 | [Valid Anagram](problems/0242-valid-anagram.md) | Easy | 49 Group Anagrams | folklore | Lycophron, 3rd century BC (word play) | Not found | missing | medium |
+| 271 | [Encode and Decode Strings](problems/0271-encode-and-decode-strings.md) | Medium | 20 Valid Parentheses | folklore | Bernstein, netstrings, 1997 | Not found | partial | medium |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 332 | [Reconstruct Itinerary](problems/0332-reconstruct-itinerary.md) | Hard | 207 Course Schedule | paper | Euler, 1736 (Königsberg bridges) | 1736 | found | high |
 | 347 | [Top K Frequent Elements](problems/0347-top-k-frequent-elements.md) | Medium | 215 Kth Largest Element in an Array | folklore | Hoare, 1961 (selection step only) | Not found | partial | medium |
