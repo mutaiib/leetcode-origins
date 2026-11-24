@@ -8,10 +8,11 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-23 problems so far: 13 found, 9 partial, 1 missing.
+24 problems so far: 13 found, 9 partial, 2 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
+| 1 | [Two Sum](problems/0001-two-sum.md) | Easy | 167 Two Sum II, 15 3Sum | unknown | Not found | Not found | missing | high |
 | 5 | [Longest Palindromic Substring](problems/0005-longest-palindromic-substring.md) | Medium | 647 Palindromic Substrings | paper | Manacher, 1975 | Not found | partial | medium |
 | 15 | [3Sum](problems/0015-3sum.md) | Medium | 1 Two Sum, 167 Two Sum II | paper | Gajentaan and Overmars, 1995 | 1995 | found | high |
 | 20 | [Valid Parentheses](problems/0020-valid-parentheses.md) | Easy | 150 Evaluate Reverse Polish Notation, 224 Basic Calculator | folklore | Samelson and Bauer, 1959 (stack method) | Not found | partial | medium |
