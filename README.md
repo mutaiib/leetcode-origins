@@ -8,14 +8,15 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-5 problems so far: 2 found, 2 partial, 1 missing.
+6 problems so far: 2 found, 3 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
 | 15 | [3Sum](problems/0015-3sum.md) | Medium | 1 Two Sum, 167 Two Sum II | paper | Gajentaan and Overmars, 1995 | 1995 | found | high |
+| 20 | [Valid Parentheses](problems/0020-valid-parentheses.md) | Easy | 150 Evaluate Reverse Polish Notation, 224 Basic Calculator | folklore | Samelson and Bauer, 1959 (stack method) | Not found | partial | medium |
 | 42 | [Trapping Rain Water](problems/0042-trapping-rain-water.md) | Hard | 84 Largest Rectangle in Histogram, 11 Container With Most Water | unknown | Not found | Not found | missing | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
-| 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
+| 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 
 Click a problem for its page in [`problems/`](problems/). Each page links to LeetCode, lists the people involved and says what we could not find. The same data is in [`data/problems.csv`](data/problems.csv) so you can sort it.
