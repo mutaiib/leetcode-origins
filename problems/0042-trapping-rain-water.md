@@ -50,4 +50,4 @@ Each link was opened on 2026-11-24 and checked against the claim it supports.
 |----|--------|----------|--------|
 | S1 | [techinterview.org article](https://www.techinterview.org/post/3233474757/trapping-rain-water-optimization-journey/) | Says "around since at least 2010" | Loads. Gives no source for the date, so we do not rely on it. |
 
-Searched without success: contest archives (SPOJ, UVa, ICPC) and general web search for early versions. The LeetCode page did not load from our research setup.
+Searched without success: web searches for early versions, including searches naming SPOJ, UVa and ICPC. The LeetCode page did not load from our research setup.
