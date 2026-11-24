@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-8 problems so far: 4 found, 3 partial, 1 missing.
+9 problems so far: 5 found, 3 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -17,6 +17,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 36 | [Valid Sudoku](problems/0036-valid-sudoku.md) | Medium | 37 Sudoku Solver | book | Dell Pencil Puzzles & Word Games, May 1979 | 1979 | found | high |
 | 42 | [Trapping Rain Water](problems/0042-trapping-rain-water.md) | Hard | 84 Largest Rectangle in Histogram, 11 Container With Most Water | unknown | Not found | Not found | missing | high |
 | 53 | [Maximum Subarray](problems/0053-maximum-subarray.md) | Medium | 152 Maximum Product Subarray, 121 Best Time to Buy and Sell Stock | paper | Grenander (1977), told by Bentley (1984) | 1977 | found | high |
+| 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
