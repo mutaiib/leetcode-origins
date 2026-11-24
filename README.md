@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-19 problems so far: 11 found, 7 partial, 1 missing.
+20 problems so far: 12 found, 7 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -23,6 +23,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle.md) | Easy | 142 Linked List Cycle II, 287 Find the Duplicate Number | book | Knuth, 1969 (credits Floyd) | 1969 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
 | 207 | [Course Schedule](problems/0207-course-schedule.md) | Medium | 210 Course Schedule II, 269 Alien Dictionary | paper | Kahn, 1962 | 1962 | found | medium |
+| 208 | [Implement Trie (Prefix Tree)](problems/0208-implement-trie-prefix-tree.md) | Medium | 211 Design Add and Search Words | paper | de la Briandais, 1959 | 1959 | found | medium |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 332 | [Reconstruct Itinerary](problems/0332-reconstruct-itinerary.md) | Hard | 207 Course Schedule | paper | Euler, 1736 (Königsberg bridges) | 1736 | found | high |
 | 347 | [Top K Frequent Elements](problems/0347-top-k-frequent-elements.md) | Medium | 215 Kth Largest Element in an Array | folklore | Hoare, 1961 (selection step only) | Not found | partial | medium |
