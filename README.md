@@ -1,0 +1,30 @@
+# LeetCode Origins
+
+Where do LeetCode problems come from? This repo traces well-known problems back to their first source, such as a research paper, a textbook or a programming contest.
+
+## Why this exists
+
+Many LeetCode problems look like quick puzzles. Some started as research questions that took trained people a long time to answer. If you struggle with a problem you have never seen, that is normal. This repo shows the history, with sources, one problem at a time.
+
+## The table
+
+| # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
+|---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
+| 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
+| 15 | [3Sum](problems/0015-3sum.md) | Medium | 1 Two Sum, 167 Two Sum II | paper | Gajentaan and Overmars, 1995 | 1995 | found | high |
+| 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | 1993 | partial | medium |
+
+Click a problem for its page in [`problems/`](problems/). Each page links to LeetCode, lists the people involved and says what we could not find. The same data is in [`data/problems.csv`](data/problems.csv) so you can sort it.
+
+## How to read an entry
+
+- **Trace status** says how far we got. "Found" means we have the original source. "Partial" means we know roughly where it came from. "Missing" means we found nothing older than the coding sites.
+- **Confidence** says how sure we are (high, medium or low).
+- **Compares to** lists other problems that use the same idea. If you solved one, the others should feel familiar.
+- **"Not found"** means we looked and found no record. We never guess a name.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules and [PLAN.md](PLAN.md) for what comes next.
+
+## A note on LeetCode content
+
+We link to LeetCode problems. We do not copy their problem statements.
