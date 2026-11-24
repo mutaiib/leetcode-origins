@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-12 problems so far: 7 found, 4 partial, 1 missing.
+13 problems so far: 8 found, 4 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -22,8 +22,9 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
-| 743 | [Network Delay Time](problems/0743-network-delay-time.md) | Medium | 787 Cheapest Flights Within K Stops, 1631 Path With Minimum Effort, 1584 | paper | Dijkstra, 1959 | 1959 | found | high |
+| 743 | [Network Delay Time](problems/0743-network-delay-time.md) | Medium | 787 Cheapest Flights Within K Stops, 1631 Path With Minimum Effort, 1584 Min Cost to Connect All Points | paper | Dijkstra, 1959 | 1959 | found | high |
 | 1143 | [Longest Common Subsequence](problems/1143-longest-common-subsequence.md) | Medium | 72 Edit Distance, 300 Longest Increasing Subsequence | paper | Wagner and Fischer, 1974 | Not found | partial | medium |
+| 1584 | [Min Cost to Connect All Points](problems/1584-min-cost-to-connect-all-points.md) | Medium | 743 Network Delay Time, 684 | paper | Borůvka, 1926 | 1926 | found | high |
 
 Click a problem for its page in [`problems/`](problems/). Each page links to LeetCode, lists the people involved and says what we could not find. The same data is in [`data/problems.csv`](data/problems.csv) so you can sort it.
 
