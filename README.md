@@ -8,12 +8,13 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-25 problems so far: 13 found, 10 partial, 2 missing.
+26 problems so far: 13 found, 10 partial, 3 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
 | 1 | [Two Sum](problems/0001-two-sum.md) | Easy | 167 Two Sum II, 15 3Sum | unknown | Not found | Not found | missing | high |
 | 5 | [Longest Palindromic Substring](problems/0005-longest-palindromic-substring.md) | Medium | 647 Palindromic Substrings | paper | Manacher, 1975 | Not found | partial | medium |
+| 11 | [Container With Most Water](problems/0011-container-with-most-water.md) | Medium | 42 Trapping Rain Water, 167 Two Sum II | unknown | Not found | Not found | missing | high |
 | 15 | [3Sum](problems/0015-3sum.md) | Medium | 1 Two Sum, 167 Two Sum II | paper | Gajentaan and Overmars, 1995 | 1995 | found | high |
 | 20 | [Valid Parentheses](problems/0020-valid-parentheses.md) | Easy | 150 Evaluate Reverse Polish Notation, 224 Basic Calculator | folklore | Samelson and Bauer, 1959 (stack method) | Not found | partial | medium |
 | 36 | [Valid Sudoku](problems/0036-valid-sudoku.md) | Medium | 37 Sudoku Solver | book | Dell Pencil Puzzles & Word Games, May 1979 | 1979 | found | high |
