@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-31 problems so far: 13 found, 11 partial, 7 missing.
+32 problems so far: 13 found, 11 partial, 8 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -25,6 +25,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 70 | [Climbing Stairs](problems/0070-climbing-stairs.md) | Easy | 746 Min Cost Climbing Stairs, 322 Coin Change | book | Pingala, c. 450–200 BC | c. 450–200 BC | found | medium |
 | 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 Longest Common Subsequence | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
+| 125 | [Valid Palindrome](problems/0125-valid-palindrome.md) | Easy | 5 Longest Palindromic Substring, 167 Two Sum II | folklore | Sator Square, 1st century AD (word play) | Not found | missing | medium |
 | 128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence.md) | Medium | 217 Contains Duplicate | unknown | Not found | Not found | missing | high |
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle.md) | Easy | 142 Linked List Cycle II, 287 Find the Duplicate Number | book | Knuth, 1969 (credits Floyd) | 1969 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
