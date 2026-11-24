@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-27 problems so far: 13 found, 11 partial, 3 missing.
+28 problems so far: 13 found, 11 partial, 4 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -24,12 +24,13 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 70 | [Climbing Stairs](problems/0070-climbing-stairs.md) | Easy | 746 Min Cost Climbing Stairs, 322 Coin Change | book | Pingala, c. 450–200 BC | c. 450–200 BC | found | medium |
 | 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 Longest Common Subsequence | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
+| 128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence.md) | Medium | 217 Contains Duplicate | unknown | Not found | Not found | missing | high |
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle.md) | Easy | 142 Linked List Cycle II, 287 Find the Duplicate Number | book | Knuth, 1969 (credits Floyd) | 1969 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
 | 167 | [Two Sum II](problems/0167-two-sum-ii-input-array-is-sorted.md) | Medium | 1 Two Sum, 15 3Sum, 11 Container With Most Water | folklore | Gajentaan and Overmars, 1995 (3SUM inner step) | Not found | partial | medium |
 | 207 | [Course Schedule](problems/0207-course-schedule.md) | Medium | 210 Course Schedule II, 269 Alien Dictionary | paper | Kahn, 1962 | 1962 | found | medium |
 | 208 | [Implement Trie (Prefix Tree)](problems/0208-implement-trie-prefix-tree.md) | Medium | 211 Design Add and Search Words | paper | de la Briandais, 1959 | 1959 | found | medium |
-| 217 | [Contains Duplicate](problems/0217-contains-duplicate.md) | Easy | 1 Two Sum, 128 | paper | Ben-Or, 1983 (lower bound) | Not found | partial | medium |
+| 217 | [Contains Duplicate](problems/0217-contains-duplicate.md) | Easy | 1 Two Sum, 128 Longest Consecutive Sequence | paper | Ben-Or, 1983 (lower bound) | Not found | partial | medium |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 332 | [Reconstruct Itinerary](problems/0332-reconstruct-itinerary.md) | Hard | 207 Course Schedule | paper | Euler, 1736 (Königsberg bridges) | 1736 | found | high |
 | 347 | [Top K Frequent Elements](problems/0347-top-k-frequent-elements.md) | Medium | 215 Kth Largest Element in an Array | folklore | Hoare, 1961 (selection step only) | Not found | partial | medium |
