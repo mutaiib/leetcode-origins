@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-13 problems so far: 8 found, 4 partial, 1 missing.
+14 problems so far: 9 found, 4 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -20,6 +20,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 Longest Common Subsequence | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-evaluate-reverse-polish-notation.md) | Medium | 224 Basic Calculator, 20 Valid Parentheses | paper | Burks, Warren and Wright, 1954 | 1954 | found | high |
+| 207 | [Course Schedule](problems/0207-course-schedule.md) | Medium | 210 Course Schedule II, 269 Alien Dictionary | paper | Kahn, 1962 | 1962 | found | medium |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 | 743 | [Network Delay Time](problems/0743-network-delay-time.md) | Medium | 787 Cheapest Flights Within K Stops, 1631 Path With Minimum Effort, 1584 Min Cost to Connect All Points | paper | Dijkstra, 1959 | 1959 | found | high |
