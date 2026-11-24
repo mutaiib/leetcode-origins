@@ -8,7 +8,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 
 ## The table
 
-18 problems so far: 11 found, 6 partial, 1 missing.
+19 problems so far: 11 found, 7 partial, 1 missing.
 
 | # | Problem | Difficulty | Compares to | Origin type | Earliest source | Year | Trace status | Confidence |
 |---|---------|------------|-------------|-------------|-----------------|------|--------------|------------|
@@ -25,6 +25,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 207 | [Course Schedule](problems/0207-course-schedule.md) | Medium | 210 Course Schedule II, 269 Alien Dictionary | paper | Kahn, 1962 | 1962 | found | medium |
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 332 | [Reconstruct Itinerary](problems/0332-reconstruct-itinerary.md) | Hard | 207 Course Schedule | paper | Euler, 1736 (Königsberg bridges) | 1736 | found | high |
+| 347 | [Top K Frequent Elements](problems/0347-top-k-frequent-elements.md) | Medium | 215 Kth Largest Element in an Array | folklore | Hoare, 1961 (selection step only) | Not found | partial | medium |
 | 416 | [Partition Equal Subset Sum](problems/0416-partition-equal-subset-sum.md) | Medium | 494 Target Sum, 322 | paper | Mathews, 1897 (knapsack family) | 1897 | partial | medium |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 | 743 | [Network Delay Time](problems/0743-network-delay-time.md) | Medium | 787 Cheapest Flights Within K Stops, 1631 Path With Minimum Effort, 1584 Min Cost to Connect All Points | paper | Dijkstra, 1959 | 1959 | found | high |
