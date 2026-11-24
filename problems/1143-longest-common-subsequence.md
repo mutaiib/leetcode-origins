@@ -30,8 +30,6 @@ The table method for this problem is usually credited to Robert Wagner and Micha
 
 Researchers kept improving on it. In 1975, Dan Hirschberg showed how to find the answer using far less memory [S1]. In 1978, David Maier proved that the version with many input strings is NP-hard, meaning no fast method is expected [S1].
 
-This problem is also behind `diff`, the tool that shows the changes between two files.
-
 ## People
 
 | Person | Role | Year | What the source says | Source | Confidence |
@@ -44,7 +42,6 @@ This problem is also behind `diff`, the tool that shows the changes between two 
 ## What we could not find
 
 - Who first stated the problem.
-- A source for the link to `diff`. That point is general knowledge and not sourced here.
 
 ## Sources
 

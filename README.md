@@ -19,7 +19,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 42 | [Trapping Rain Water](problems/0042-trapping-rain-water.md) | Hard | 84 Largest Rectangle in Histogram, 11 Container With Most Water | unknown | Not found | Not found | missing | high |
 | 51 | [N-Queens](problems/0051-n-queens.md) | Hard | 52 N-Queens II, 37 Sudoku Solver | book | Bezzel, 1848 (chess puzzle) | 1848 | found | medium |
 | 53 | [Maximum Subarray](problems/0053-maximum-subarray.md) | Medium | 152 Maximum Product Subarray, 121 Best Time to Buy and Sell Stock | paper | Grenander (1977), told by Bentley (1984) | 1977 | found | high |
-| 70 | [Climbing Stairs](problems/0070-climbing-stairs.md) | Easy | 746 Min Cost Climbing Stairs, 322 | book | Pingala, c. 450–200 BC | c. 450–200 BC | found | medium |
+| 70 | [Climbing Stairs](problems/0070-climbing-stairs.md) | Easy | 746 Min Cost Climbing Stairs, 322 Coin Change | book | Pingala, c. 450–200 BC | c. 450–200 BC | found | medium |
 | 72 | [Edit Distance](problems/0072-edit-distance.md) | Medium | 1143 Longest Common Subsequence | paper | Levenshtein, 1965 | 1965 | found | high |
 | 84 | [Largest Rectangle in Histogram](problems/0084-largest-rectangle-in-histogram.md) | Hard | 42 Trapping Rain Water, 739 Daily Temperatures, 85 Maximal Rectangle | contest | University of Ulm Local Contest 2003, Problem H | 2003 | partial | medium |
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle.md) | Easy | 142 Linked List Cycle II, 287 Find the Duplicate Number | book | Knuth, 1969 (credits Floyd) | 1969 | partial | medium |
@@ -29,7 +29,7 @@ Many LeetCode problems look like quick puzzles. Some started as research questio
 | 300 | [Longest Increasing Subsequence](problems/0300-longest-increasing-subsequence.md) | Medium | 1143 Longest Common Subsequence, 354 Russian Doll Envelopes | paper | Schensted, 1961 | 1961 | found | medium |
 | 332 | [Reconstruct Itinerary](problems/0332-reconstruct-itinerary.md) | Hard | 207 Course Schedule | paper | Euler, 1736 (Königsberg bridges) | 1736 | found | high |
 | 347 | [Top K Frequent Elements](problems/0347-top-k-frequent-elements.md) | Medium | 215 Kth Largest Element in an Array | folklore | Hoare, 1961 (selection step only) | Not found | partial | medium |
-| 416 | [Partition Equal Subset Sum](problems/0416-partition-equal-subset-sum.md) | Medium | 494 Target Sum, 322 | paper | Mathews, 1897 (knapsack family) | 1897 | partial | medium |
+| 416 | [Partition Equal Subset Sum](problems/0416-partition-equal-subset-sum.md) | Medium | 494 Target Sum, 322 Coin Change | paper | Mathews, 1897 (knapsack family) | 1897 | partial | medium |
 | 684 | [Redundant Connection](problems/0684-redundant-connection.md) | Medium | 323 Number of Connected Components, 1584 Min Cost to Connect All Points | folklore | Galler and Fischer, 1964 (union-find) | Not found | partial | medium |
 | 739 | [Daily Temperatures](problems/0739-daily-temperatures.md) | Medium | 84 Largest Rectangle in Histogram, 496 Next Greater Element I | folklore | Berkman, Schieber and Vishkin, 1993 (general problem) | Not found | partial | medium |
 | 743 | [Network Delay Time](problems/0743-network-delay-time.md) | Medium | 787 Cheapest Flights Within K Stops, 1631 Path With Minimum Effort, 1584 Min Cost to Connect All Points | paper | Dijkstra, 1959 | 1959 | found | high |
@@ -49,8 +49,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules.
 
 ## What comes next
 
-- Add more problems, starting with the ones that have a real history: classic graph, dynamic programming and string problems.
-- Check the original papers where we have only relied on Wikipedia so far. Each page lists what is still unchecked.
+- Add more problems from the NeetCode 150, starting with ones that likely have a history, such as 322 Coin Change and 787 Cheapest Flights Within K Stops.
+- Read the original papers where a page relies on Wikipedia. Each page lists what is still unchecked under "Sources".
+- Problems already checked and found to have no traceable history are marked "missing", so the gaps stay visible.
 
 ## A note on LeetCode content
 

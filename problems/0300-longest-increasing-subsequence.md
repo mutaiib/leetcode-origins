@@ -30,7 +30,7 @@ In 1935, Paul Erdős and George Szekeres proved that any list of distinct number
 
 In 1961, Craige Schensted published a paper on longest increasing and decreasing subsequences, and Wikipedia cites it for the O(n log n) bound [S1]. In 1975, Michael Fredman studied the binary-search version and credited it to Donald Knuth [S1].
 
-The problem kept mathematicians busy for decades. In 1999, Baik, Deift and Johansson found the exact pattern its length follows for random lists [S1].
+Mathematicians kept studying it. In 1999, Baik, Deift and Johansson found the exact pattern its length follows for random lists [S1].
 
 ## People
 
